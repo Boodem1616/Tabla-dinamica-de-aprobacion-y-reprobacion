@@ -1,0 +1,17 @@
+:root{
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #cccbb9;
+}
+.main{
+    text-align: center;
+}
+.tabla{
+    border-collapse: collapse;
+    width: 50%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+}
